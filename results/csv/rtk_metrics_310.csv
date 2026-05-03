@@ -1,0 +1,2 @@
+mode,rover_station,base_station,doy,baseline_km,total_epochs,horizontal_rms_m,vertical_rms_m,mean_horizontal_error_m,mean_vertical_error_m,median_horizontal_error_m,median_vertical_error_m,p95_horizontal_error_m,p95_vertical_error_m,fixed_epochs,float_epochs,single_epochs,fixing_rate,float_rate,single_rate
+RTK,THU200GRL,RESO00CAN,310,745.0483589962735,784,83.08742568383437,26.804304448856424,78.48605313630586,4.287159625780509,89.1440397621332,10.367202359057975,104.31075489008272,53.99166939442819,0,784,0,0.0,1.0,0.0

@@ -1,0 +1,12 @@
+{
+  "name": "gnss-rtklib-ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/workspace",
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/workspace,type=bind"
+  ],
+  "postCreateCommand": "python3 -m venv .venv && . .venv/bin/activate && pip install -r /workspace/requirements.txt"
+}

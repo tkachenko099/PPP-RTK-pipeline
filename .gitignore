@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/
+resulta/
+
+*.SP3
+*.CLK
+*.23d
+*.23o
+*.nav
+
+.env
+
+*.csv
+*.pos

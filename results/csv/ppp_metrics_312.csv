@@ -1,0 +1,2 @@
+mode,station,doy,total_epochs,horizontal_rms_m,vertical_rms_m,mean_horizontal_error_m,mean_vertical_error_m,median_horizontal_error_m,median_vertical_error_m,p95_horizontal_error_m,p95_vertical_error_m
+PPP,THU200GRL,312,2880,5.681528711598177,1.140367636659412,5.654912151882459,0.4328622341673143,5.71592151149855,0.40819775388821833,6.4026388818585795,2.5295230131019566
